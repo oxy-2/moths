@@ -1,0 +1,92 @@
+item,selection,price per unit,quantity,source,used for
+components for the boards,,,,,
+,,,,,
+,,,,,
+ics (like chips):,,,,,
+,,,,,
+1PCS~50PCS/LOT  NRF52833-QDAA  NRF52833  N52833  QDAA  QFN40  NEW ORIGINAL,20PCS,"59,08€/lot",1,https://www.aliexpress.com/item/1005013150388747.html,"U1 - MCU (QFN40, QDAA)"
+10pcs/lot MCP73831T-2ACI/OT SOT-23-5 MCP73831T-2ACI SOT MCP73831T MCP73831 SMD In Stock,10pcs/lot,"2,78€/lot",2,https://www.aliexpress.com/item/1005007439657191.html,U3 - LiPo charger (4.2 V version)
+,,,,,
+,,,,,
+crystals:,,,,,
+,,,,,
+10PCS 3225 Passive Crystal SMD 4-Pin 8MHZ 11.0592MHZ 12MHZ 13.56MHZ 16MHZ 20MHZ 22.1184MHZ 24MHZ 27.12 26 27 30 32 40 48MHZ,32 MHZ,"0,84€/lot",2,https://www.aliexpress.com/item/1005008791845524.html,Y1 - 32 MHz HFXO (needs 8 pF load - verify before use)
+10-100PCS/Lot Original 32.768K 3215 NX3215SA NEW NDK 9PF  Passive chip crystal 32.768KHZ resonator,10pcs NX3215SA,"2,39€/lot",2,https://www.aliexpress.com/item/1005006215688181.html,Y2 - 32.768 kHz LFXO (9 pF load)
+"batteries , connectors, switch, leds:",,,,,
+3.7V 120mAh LiPo Rechargeable Battery 402020 042020 for Cordless Phone Walkie Talkie Bluetooth Mouse Speaker,402020-120mAh 10PCS,"17,60€/lot",1,https://www.aliexpress.com/item/1005012820593705.html,Power - 402020 LiPo
+10/100PCS TYPE-C-31-M-12 8.94*7.3mm USB Connector SMD,10PCS,"3,52€/lot",2,https://www.aliexpress.com/item/1005012104226670.html,J3 - USB-C
+10PCS 3*6*2.5 NO Micro Switch Normally Open 3*6 SMD Touch Silica Gel Button Keys Interrupteur 4*6 NC Soft Button SMD 3x6x2.5,Other,"1,10€/lot",2,https://www.aliexpress.com/item/1005005587059448.html,SW1 - tact switch
+100pcs SMD LED 0402 0603 0805 1206 white red blue yellow green orange High brightness LED Light Emitting Diode,0603-white-100PCS,"1,83€/lot",1,https://www.aliexpress.com/item/1005009246478386.html,"D1, D2 - status LEDs"
+,,,,,
+,,,,,
+caps:,,,,,
+,,,,,
+100pcs/lot 0201 0402 0603 0805 1206 SMD Ceramic capacitor NPO COG 1pF 1.1pF 1.2pF 1.3pF 1.4pF 1.5pF 1.6pF 1.8pF 2pF 2.2pF 50V,0402 1.2pF NPO 50V,"2,50€/lot",1,https://www.aliexpress.com/item/1005007477330042.html,C1 - RF shunt 1.2 pF (0402 NP0)
+100pcs/lot 0201 0402 0603 0805 1206 SMD Ceramic capacitor NPO COG 1pF 1.1pF 1.2pF 1.3pF 1.4pF 1.5pF 1.6pF 1.8pF 2pF 2.2pF 50V,0402 1pF NPO 50V,"2,36€/lot",1,https://www.aliexpress.com/item/1005007477330042.html,C2 - RF shunt 1.0 pF at ANT (0402 NP0)
+50-100pcs 0402 0603 0805 1206 1210 50V Chip ceramic capacitor MLCC 1PF 2.2pf 3.3 4.7 10uf 22 33 47 100 220 330 470nf 10%,47nf/0402(100pcs),"0,63€/lot",1,https://www.aliexpress.com/item/1005012410598631.html,"DEC4/DEC6 47 nF cap for DC-DC (0402) - new, not yet in schematic"
+100pcs 12PF 18PF 27PF 33PF 47PF 100PF 220PF 470PF NPO Error 5% 50V 0603 33P SMD Thick Film Chip Multilayer Ceramic Capacitor,0603-100pf,"1,42€/lot",1,https://www.aliexpress.com/item/4000092664530.html,C6 - DEC3 100 pF (0603 NP0)
+200pcs 0603 1608 SMD Chip Multilayer Ceramic Capacitor 0.1pF - 22uF 10pF 22pF 100pF 1nF 10nF 100nF 0.1uF 1uF 2.2uF 4.7uF 10uF,100nF 50V,"2,37€/lot",1,https://www.aliexpress.com/item/1005007660078779.html,"100 nF decoupling (C5, C9, C16 + VDD)"
+200pcs 0603 1608 SMD Chip Multilayer Ceramic Capacitor 0.1pF - 22uF 10pF 22pF 100pF 1nF 10nF 100nF 0.1uF 1uF 2.2uF 4.7uF 10uF,4.7uF 10V,"2,51€/lot",1,https://www.aliexpress.com/item/1005007660078779.html,"4.7 uF bulk (C10-C13, C17 + VDD)"
+100pcs Chip Ceramic High Frequency Capacitor COG 0201 0402 0603 0805 10pF 11pF 12pF 13pF 15pF 16pF 18pF 20pF 22pF 24pF 50V,0603 12pF 50V NPO/China Mainland,"2,32€/lot",1,https://www.aliexpress.com/item/1005002958706092.html,"C3, C4, C14, C15 - crystal load caps"
+50pcs/100pcs SMD Ceramic Capacitors 0201 0402 0603 0805 1206 1uF 2.2uf 3.3 4.7uF 10uF 22uF 47uF 6.3V 10V 16V 25V 50V 100V X5RX7R,0603 1UF 25V X7R/China Mainland/100pcs,"4,10€/lot",1,https://www.aliexpress.com/item/1005012364450156.html,"C7, C8 - DEC4/6 and DECUSB 1 uF"
+,,,,,
+,,,,,
+inductors:,,,,,
+,,,,,
+100PCS 0402 0603 0805 1206 100uH  0.1.2.3.4.5.6.7.8.9/NH/ 1 2 3 4 5 6 7 8 9 NH 1uh 10123456789NH/UH SMD Chip Multilayer Inductor,0402 4.7nh,"3,37€/lot",1,https://www.aliexpress.com/item/1005010119674009.html,L3 - RF series 4.7 nH (0402)
+100PCS 0402 0603 0805 1206 100uH  0.1.2.3.4.5.6.7.8.9/NH/ 1 2 3 4 5 6 7 8 9 NH 1uh 10123456789NH/UH SMD Chip Multilayer Inductor,0402 2.2nh,"3,37€/lot",1,https://www.aliexpress.com/item/1005010119674009.html,L4 - RF series 2.2 nH (0402)
+100pcs SMD Inductors 1206 0805 0603 3.3nH 24nH 27nH 47nH 470nH 560nH 1uH 2.2uH 3.3uH 4.7uH 6.8uH 10uH 22uH 33uH 47uH 68uH 100uH,0603 10uH,"4,09€/lot",1,https://www.aliexpress.com/item/1005012332532786.html,L2 - DC-DC 10 uH (0603)
+100pcs SMD Inductors 0603 1nH 2.2nH 4.7nH 10nH 100nH 220nH 470nH 1uH 4.7uH 10uH 15uH 47uH Chip Inductors,0603 15nH,"2,51€/lot",1,https://www.aliexpress.com/item/1005012326190724.html,L1 - DC-DC 15 nH (0603)
+,,,,,
+,,,,,
+resistors:,,,,,
+,,,,,
+300pcs/lot 0402 1% SMD resistor 0R~10M 1/16W 0 1 10 100 150 220 330 ohm 1K 2.2K 4.7K 10K 100K 1R 10R 100R 150R 220R 330R 1M 10M,0R/China Mainland,"3,00€/lot",1,https://www.aliexpress.com/item/1005011772831207.html,R1 - 0 ohm RF pad (0402) + tuning
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,820K,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,R4 - battery divider 820k
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,10K,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,R10 - charger PROG 10k (~100 mA)
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,1K,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,"R11, R12 - LED resistors 1k"
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,5.1K,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,"R8, R9 - USB-C CC pull-downs 5.1k"
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,2.2R,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,"2.2 ohm series resistor on VBUS - new, not yet in schematic"
+100pcs 1% 0603 SMD resistor 0R ~ 10M 1/10W 0.1 1 10 47 100 150 220 330 ohm 1K 2.2K 10K 100K 0.1R 1R 10R 100R 150R 220R 330R 1M,2M,"0,79€/lot",1,https://www.aliexpress.com/item/1005011982912733.html,R5 - battery divider 2M
+,,,,,
+materials - items (aliexpress),,"139,06€",,,
+materials - listed shipping,,"24,36€",,,
+materials (cart items + shipping),,"163,42€ = 177,64 USD",,,
+,,,,,
+,,,,,
+"tools and consumables (microscope, flux, etc.)",,,,,
+,,,,,
+ALIENTEK HP20 Hot Plate 200W Soldering Station Preheater MINI Heating Plate PD3.1 Digital Constant Temperature 350° Heating Tool,HP20 Hot Plate,"74,60€",1,https://www.aliexpress.com/item/1005010541016543.html,Reflow hot plate
+Podofo Fume Extractor 150W Soldering Smoke Extractor Welding Smoke Purifier with 3-Stage Filters &LED Strong Suction Purifier Fume Extractor for DIY Welding and Engraving,ZJ-802S/Germany,"67,87€",1,https://www.aliexpress.com/item/1005012777463057.html,Fume extractor
+Sn96.5Ag3.0Cu0.5 SAC305 High Temp Lead-Free Solder Paste Needle Tube 217℃ 20g,305-20g,"6,73€",1,https://www.aliexpress.com/item/1005011920619839.html,Solder paste (lead-free)
+MECHANIC UV223 UV559 Neutral Soldering Flux Lead Free No Clean Solder Paste for Phone PCB BGA SMD IC Motherboard Welding Repair,UV559 3PCS,"9,40€",1,https://www.aliexpress.com/item/1005013038005163.html,Flux
+ESPLB 100% Copper 20/30/40g Welding Soldering Iron Tip Cleaning Cleaner Ball Auxiliary Tools for Wiping Mechanical Accessories,40g,"3,14€",2,https://www.aliexpress.com/item/32884528849.html,Soldering iron tip cleaner (copper)
+WCH-Link Debugger CMSIS-DAP - USB Type-C SWD Programmer for RISC-V CH32V STM32 ARM Cortex-M,TYPE-C,"3,47€",1,https://www.aliexpress.com/item/1005009998144559.html,SWD programmer (CMSIS-DAP mode)
+,,,,,
+,,,,,
+tools from alibaba:,,,,,
+,,,,,
+MECHANIC ROBOT 6560T-B11 Trinocular Stereo Industrial Microscope 6.5-60X Continuous Zoom WF10X25 Eyepiece 0.45X,equipment&tool type: Repair kits,"290,00€ (final checkout; listing 190,47€ + shipping/tax)",1,https://www.alibaba.com/product-detail/MECHANIC-ROBOT-6560T-B11-Trinocular-Stereo_1601422150007.html,Inspecting QFN40 / 0402 soldering
+,,,,,
+,,,,,
+,,,,,
+total tools (aliexpress items + shipping + microscope),,"458,35€ = 498,23 USD so like u add the bullshit shipping and vat and some how my cart is fucking like 550 usd, holy madeira tax",,,
+,,,,,
+,,,,,
+,,,,,
+ordered seperately (like not here) (and not counted in totals):,,,,,
+,,,,,
+LSM6DSV16XTR IMU,,"(price not in cart, cuz i already bought them with my own money)",20,"already ordered, in shipment",U2 - IMU
+"4-layer PCB, 25 x 25 mm, 10 + spares",,(not yet quoted),10,PCB fab,PCBs
+Solder paste stencil,,(not yet quoted),1,PCB fab,Stencil for QFN40 paste
+,,,,,
+,,,,,
+SUMMARY,,,,,
+,,,,,
+"exchange rate, 8 Dec 2026 (mid-market)","1 EUR = 1,087 USD",,,,cards/AliExpress usually add ~2-3% on top
+"materials - final checkout (rounded up, incl. conversion)",~270 USD,,,,as stated
+"tools - final checkout (rounded up, incl. conversion, microscope included)",~550 USD,,,,as stated
+total spent,~820 USD,,,,
+budget,1000 USD,,,,
+left over,~180 USD,,,,
+cross-check: raw cart numbers at mid-market rate (no VAT/fees),"materials 177,64 USD; tools 498,23 USD",,,,
